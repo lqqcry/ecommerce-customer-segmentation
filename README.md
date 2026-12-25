@@ -19,12 +19,24 @@ Kaggle: E-Commerce Customer Segmentation Dataset 2026 (50,000 customers, 53 feat
 - 可视化：柱状图、箱线图、双联对比图
 
 ## 图表
-- chart1_loyalty_spend.png
-- chart2_loyalty_count.png
-- chart3_loyalty_aov.png
-- chart4_segment_category.png
+
+![Loyalty Spend](chart1_loyalty_spend.png)
+
+![Loyalty Count](chart2_loyalty_count.png)
+
+![Loyalty AOV](chart3_loyalty_aov.png)
+
+![Segment Category](chart4_segment_category.png)
 
 ## 业务建议
 - 优先召回 High Value Inactive 用户，设计定向权益或唤醒触达
 - 重新审视会员等级体系：Diamond 人数过多，等级稀缺性和区分度不足
 - 低价值/沉睡用户采用低成本自动化维护，不投入高额运营资源
+
+  ## 项目文件说明
+- `E-commerce_Customer_Segmentation_2026.csv`：原始数据集（50,000 客户，53 字段）
+- `check_data.py`：数据体检脚本，输出字段列表与缺失值统计
+- `analysis.py`：探索性分析，查看数值字段分布与分类字段取值频次
+- `a1.py`：分组汇总分析，按客户类型、忠诚等级、活跃状态计算消费均值与人数
+- `analysis_viz.py`：生成 4 张可视化图表
+- `chart1~4.png`：业务图表输出
